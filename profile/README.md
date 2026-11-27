@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://voxelport.github.io/logo.png" width="100" alt="VoxelPort" />
+<img src="https://voxelport.in/logo.png" width="100" alt="VoxelPort" />
 
 # VoxelPort
 
@@ -8,8 +8,8 @@
 One free, open-source app for Windows and Android, backed by relays in India and Europe. Friends need no account, and hosts sign in with Discord once. Works behind Jio and Airtel (CGNAT), and Java and Bedrock players can join the same server.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-5FAE3B?style=flat-square)](https://github.com/VOXELPORT)
-[![Website](https://img.shields.io/badge/Website-voxelport.github.io-5FAE3B?style=flat-square)](https://voxelport.github.io)
-[![Status](https://img.shields.io/badge/Status-Page-5FAE3B?style=flat-square)](https://voxelport.github.io/status)
+[![Website](https://img.shields.io/badge/Website-voxelport.in-5FAE3B?style=flat-square)](https://voxelport.in)
+[![Status](https://img.shields.io/badge/Status-Page-5FAE3B?style=flat-square)](https://voxelport.in/status)
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=flat-square)](https://discord.gg/JAUfmey2fP)
 [![Download](https://img.shields.io/github/v/release/VOXELPORT/VoxelPort-App?label=Download&color=C8262B&style=flat-square)](https://github.com/VOXELPORT/VoxelPort-App/releases/latest)
 
@@ -42,7 +42,7 @@ Friends paste the address              ->  connected with vanilla Minecraft
 | [VoxelPort-App](https://github.com/VOXELPORT/VoxelPort-App) | Desktop app (Windows) — creates, imports or tunnels any Minecraft Java server. Plugin and mod installer included |
 | [voxelport-mobile](https://github.com/VOXELPORT/voxelport-mobile) | Android app, hosts a Paper server on your phone |
 | [relay](https://github.com/VOXELPORT/relay) | The Go relay server that bridges players to hosts |
-| [website](https://github.com/VOXELPORT/website) | voxelport.github.io |
+| [website](https://github.com/VOXELPORT/website) | voxelport.in |
 
 > The Fabric mod ([VoxelPort](https://github.com/VOXELPORT/VoxelPort)) is discontinued. Use the app instead: it works with any server, including Fabric and modpacks.
 
@@ -50,7 +50,7 @@ Friends paste the address              ->  connected with vanilla Minecraft
 
 ## Desktop App
 
-The desktop app is moving: the new VoxelPort (2.0, Windows) is a small native app, and the previous Electron app has a one-click button that moves you to it. There is also an **Android app** that hosts a server from your phone ([install guide](https://voxelport.github.io/guides/host-minecraft-server-android-phone), [source](https://github.com/VOXELPORT/voxelport-mobile)), with the same Discord sign-in and address backup.
+The desktop app is moving: the new VoxelPort (2.0, Windows) is a small native app, and the previous Electron app has a one-click button that moves you to it. There is also an **Android app** that hosts a server from your phone ([install guide](https://voxelport.in/guides/host-minecraft-server-android-phone), [source](https://github.com/VOXELPORT/voxelport-mobile)), with the same Discord sign-in and address backup.
 
 - **New server:** pick Vanilla, Paper or Fabric and a version — VoxelPort downloads it and starts it.
 - **Your server:** import an existing server folder, or tunnel one that's already running on any port.
@@ -75,7 +75,7 @@ The desktop app is moving: the new VoxelPort (2.0, Windows) is a small native ap
 
 The relay is a bridge, not a game server. Your world, mods and player data stay on your own machine.
 
-Check live status on the [VoxelPort status page](https://voxelport.github.io/status). Need help? Open a ticket in our [Discord](https://discord.gg/JAUfmey2fP).
+Check live status on the [VoxelPort status page](https://voxelport.in/status). Need help? Open a ticket in our [Discord](https://discord.gg/JAUfmey2fP).
 
 ---
 
