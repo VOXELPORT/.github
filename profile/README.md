@@ -23,7 +23,7 @@
 Create a server (Vanilla, Paper, Fabric, Forge, NeoForge or Bedrock) or import one you already have, press **Start**, then **Make public**. You get an address like `play.voxelport.in:26137` that friends paste into Minecraft. Java and Bedrock players can join the same server. Hosts sign in with Discord once; friends never need an account.
 
 - **Windows** 10 and 11 (64-bit): [VoxelPort-Setup.exe](https://github.com/VOXELPORT/VoxelPort-App/releases/latest/download/VoxelPort-Setup.exe)
-- **macOS** 11 and later, Apple silicon and Intel: [VoxelPort-macOS.dmg](https://github.com/VOXELPORT/VoxelPort-App/releases/latest/download/VoxelPort-macOS.dmg)
+- **macOS** 11 and later, Apple silicon and Intel: [VoxelPort-macOS.dmg](https://github.com/VOXELPORT/VoxelPort-App/releases/latest/download/VoxelPort-macOS.dmg) (the newest Mac build follows after 20 December 2026)
 - **Linux**: the [terminal app](https://github.com/VOXELPORT/Voxelport-cli)
 
 The apps are not code-signed yet. On Windows click **More info › Run anyway**; on a Mac the first launch needs **Open Anyway** in System Settings › Privacy & Security.
